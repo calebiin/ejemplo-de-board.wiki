@@ -1,4 +1,5 @@
 Welcome to the ejemplo-de-board wiki!
+[Documentación de markdown](https://guides.github.com/features/mastering-markdown/)
 Main page
 
 Formatos  
